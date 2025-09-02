@@ -1,0 +1,307 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #1a1c2c; /* Dark background */
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #e74c3c;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 80px 60px;
+  min-height: 100vh;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h3 {
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #e74c3c;
+  border-right: 3px solid #e74c3c;
+  padding-right: 5px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 18px;
+  color: #fff;
+  border: 1px solid #555;
+  padding: 10px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.hero-img img {
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* General Section Style */
+section {
+  padding: 80px 50px;
+}
+
+section h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #e74c3c;
+}
+
+/* About */
+#about {
+  background: #222;
+  text-align: center;
+}
+
+#about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+  color: #ccc;
+}
+/* Service Section */
+#service {
+  background: #1a1c2c;
+  text-align: center;
+  padding: 80px 50px;
+}
+
+.service-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.service-card {
+  background: #222;
+  padding: 25px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  background: #2c2f48;
+}
+
+.service-card i {
+  font-size: 40px;
+  color: #e74c3c;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #e74c3c;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+
+#portfolio p {
+  color: #ccc;
+}
+
+/* PKL Section */
+.pkl {
+  padding: 60px 20px;
+  background: #f8f9fa;
+  color: #333;
+  text-align: center;
+}
+
+.pkl h2 {
+  color: #e74c3c;
+}
+
+.pkl-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.pkl-card {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.pkl-card:hover {
+  transform: translateY(-5px);
+}
+
+.pkl-card h3 {
+  color: #e74c3c;
+  margin-bottom: 10px;
+}
+
+.pkl-card span {
+  font-size: 0.9rem;
+  color: #777;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.pkl-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Blog */
+#blog {
+  background: #1a1c2c;
+  text-align: center;
+}
+
+#blog p {
+  color: #bbb;
+}
+
+/* Contact *//* Contact Section */
+#contact {
+  background: #222;
+  text-align: center;
+  padding: 80px 50px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.contact-info i {
+  color: #e74c3c;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.contact-info a {
+  color: #e74c3c;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-img {
+    margin-top: 20px;
+  }
+}
